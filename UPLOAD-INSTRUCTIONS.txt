@@ -1,0 +1,23 @@
+WEBMASTERGJ — GitHub Pages Upload Instructions
+
+Upload the CONTENTS of this ZIP directly to the root of:
+webmastergj.github.io
+
+The repository root should show:
+- index.html
+- styles.css
+- script.js
+- 404.html
+- sitemap.xml
+- robots.txt
+- .nojekyll
+- assets/
+
+Inside assets:
+- favicon.svg
+
+Important:
+- Do NOT upload the containing folder as one nested folder.
+- index.html must be visible directly in the repository root.
+- This ZIP does NOT contain README.md.
+- GitHub Pages: Deploy from a branch → main → /(root).

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://webmastergj.github.io/sitemap.xml
